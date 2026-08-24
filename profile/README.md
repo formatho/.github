@@ -1,5 +1,7 @@
 # ⚡ Formatho
 
+<p align="center"><img src="logo.png" width="140" alt="Formatho"></p>
+
 **Privacy-first developer tools. 100+ free utilities, 100% client-side — your data never leaves your browser.**
 
 🌐 **[formatho.com](https://formatho.com)** — no tracking, no accounts, no server processing. Ever.
